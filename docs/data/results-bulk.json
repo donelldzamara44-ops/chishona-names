@@ -1,0 +1,4058 @@
+[
+ {
+  "asked_at": "2026-11-28T16:09:19.917Z",
+  "names": [
+   "zita.com",
+   "mazita.com",
+   "musha.com",
+   "kumusha.com",
+   "imba.com",
+   "dzimba.com",
+   "mari.com",
+   "pfuma.com",
+   "upfumi.com",
+   "basa.com",
+   "mabasa.com",
+   "musika.com",
+   "chitoro.com",
+   "rudo.com",
+   "moyo.com",
+   "tariro.com",
+   "rufaro.com",
+   "runyararo.com",
+   "nyasha.com",
+   "ropafadzo.com"
+  ],
+  "status": 200,
+  "ms": 5289,
+  "error": null,
+  "body": [
+   {
+    "domain": "zita.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "mazita.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "musha.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "kumusha.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "imba.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "dzimba.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "mari.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "pfuma.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "upfumi.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "basa.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "mabasa.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "musika.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "chitoro.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "rudo.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "moyo.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "tariro.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "rufaro.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "runyararo.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "nyasha.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "ropafadzo.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   }
+  ]
+ },
+ {
+  "asked_at": "2026-11-28T16:09:23.858Z",
+  "names": [
+   "simba.com",
+   "ruzivo.com",
+   "chiedza.com",
+   "nzira.com",
+   "mukana.com",
+   "budiriro.com",
+   "mhuri.com",
+   "hama.com",
+   "shamwari.com",
+   "mukoma.com",
+   "amai.com",
+   "baba.com",
+   "sekuru.com",
+   "mbuya.com",
+   "vana.com",
+   "nyika.com",
+   "nhaka.com",
+   "mutemo.com",
+   "nhau.com",
+   "mashoko.com"
+  ],
+  "status": 200,
+  "ms": 2375,
+  "error": null,
+  "body": [
+   {
+    "domain": "simba.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "ruzivo.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "chiedza.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "nzira.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "mukana.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "budiriro.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "mhuri.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "hama.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "shamwari.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "mukoma.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "amai.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "baba.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "sekuru.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "mbuya.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "vana.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "nyika.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "nhaka.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "mutemo.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "nhau.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "mashoko.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   }
+  ]
+ },
+ {
+  "asked_at": "2026-11-28T16:09:27.816Z",
+  "names": [
+   "izwi.com",
+   "zuva.com",
+   "mwedzi.com",
+   "nyeredzi.com",
+   "gomo.com",
+   "rwizi.com",
+   "mvura.com",
+   "munda.com",
+   "shumba.com",
+   "nzou.com",
+   "mombe.com",
+   "huku.com",
+   "hove.com",
+   "sadza.com",
+   "mbira.com",
+   "chikoro.com",
+   "bhuku.com",
+   "mota.com",
+   "ndege.com",
+   "tatenda.com"
+  ],
+  "status": 200,
+  "ms": 2241,
+  "error": null,
+  "body": [
+   {
+    "domain": "izwi.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "zuva.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "mwedzi.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "nyeredzi.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "gomo.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "rwizi.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "mvura.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "munda.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "shumba.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "nzou.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "mombe.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "huku.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "hove.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "sadza.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "mbira.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "chikoro.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "bhuku.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "mota.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "ndege.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "tatenda.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   }
+  ]
+ },
+ {
+  "asked_at": "2026-11-28T16:09:31.322Z",
+  "names": [
+   "mazvita.com",
+   "makorokoto.com",
+   "chipo.com",
+   "tenda.com",
+   "mukuru.com",
+   "zitarangu.com",
+   "zitaredu.com",
+   "mazitaedu.com",
+   "mushawangu.com",
+   "mushawedu.com",
+   "kumushakwedu.com",
+   "imbayangu.com",
+   "imbayedu.com",
+   "vakaimba.com",
+   "tengaimba.com",
+   "tengesaimba.com",
+   "mariyangu.com",
+   "mariyedu.com",
+   "tumiramari.com",
+   "chengetamari.com"
+  ],
+  "status": 200,
+  "ms": 1819,
+  "error": null,
+  "body": [
+   {
+    "domain": "mazvita.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "makorokoto.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "chipo.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "tenda.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "mukuru.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "zitarangu.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "zitaredu.com",
+    "availability": true,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": false,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "mazitaedu.com",
+    "availability": true,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": false,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "mushawangu.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "mushawedu.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "kumushakwedu.com",
+    "availability": true,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": false,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "imbayangu.com",
+    "availability": true,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": false,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "imbayedu.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "vakaimba.com",
+    "availability": true,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": false,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "tengaimba.com",
+    "availability": true,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": false,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "tengesaimba.com",
+    "availability": true,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": false,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "mariyangu.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "mariyedu.com",
+    "availability": true,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": false,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "tumiramari.com",
+    "availability": true,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": false,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "chengetamari.com",
+    "availability": true,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": false,
+    "supported": true,
+    "isPremium": false
+   }
+  ]
+ },
+ {
+  "asked_at": "2026-11-28T16:09:35.089Z",
+  "names": [
+   "basarangu.com",
+   "tsvagabasa.com",
+   "mabasaedu.com",
+   "mhuriyangu.com",
+   "mhuriyedu.com",
+   "vanavangu.com",
+   "shamwariyangu.com",
+   "nyikayedu.com",
+   "nhakayedu.com",
+   "mutemowedu.com",
+   "chitorochangu.com",
+   "chitorochedu.com",
+   "musikawedu.com",
+   "tengapano.com",
+   "tengesapano.com",
+   "motayangu.com",
+   "tengamota.com",
+   "mundawangu.com",
+   "mombedzangu.com",
+   "chikorochedu.com"
+  ],
+  "status": 200,
+  "ms": 1683,
+  "error": null,
+  "body": [
+   {
+    "domain": "basarangu.com",
+    "availability": true,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": false,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "tsvagabasa.com",
+    "availability": true,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": false,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "mabasaedu.com",
+    "availability": true,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": false,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "mhuriyangu.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "mhuriyedu.com",
+    "availability": true,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": false,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "vanavangu.com",
+    "availability": true,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": false,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "shamwariyangu.com",
+    "availability": true,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": false,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "nyikayedu.com",
+    "availability": true,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": false,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "nhakayedu.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "mutemowedu.com",
+    "availability": true,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": false,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "chitorochangu.com",
+    "availability": true,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": false,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "chitorochedu.com",
+    "availability": true,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": false,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "musikawedu.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "tengapano.com",
+    "availability": true,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": false,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "tengesapano.com",
+    "availability": true,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": false,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "motayangu.com",
+    "availability": true,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": false,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "tengamota.com",
+    "availability": true,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": false,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "mundawangu.com",
+    "availability": true,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": false,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "mombedzangu.com",
+    "availability": true,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": false,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "chikorochedu.com",
+    "availability": true,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": false,
+    "supported": true,
+    "isPremium": false
+   }
+  ]
+ },
+ {
+  "asked_at": "2026-11-28T16:09:38.282Z",
+  "names": [
+   "dzidzashona.com",
+   "bhukurangu.com",
+   "moyowangu.com",
+   "rudorwangu.com",
+   "tinotenda.com",
+   "ndatenda.com",
+   "mazvitaenyu.com",
+   "taurashona.com",
+   "nhaudzedu.com",
+   "izwirangu.com",
+   "izwiredu.com"
+  ],
+  "status": 200,
+  "ms": 1611,
+  "error": null,
+  "body": [
+   {
+    "domain": "dzidzashona.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "bhukurangu.com",
+    "availability": true,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": false,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "moyowangu.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "rudorwangu.com",
+    "availability": true,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": false,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "tinotenda.com",
+    "availability": false,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": true,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "ndatenda.com",
+    "availability": true,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": false,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "mazvitaenyu.com",
+    "availability": true,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": false,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "taurashona.com",
+    "availability": true,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": false,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "nhaudzedu.com",
+    "availability": true,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": false,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "izwirangu.com",
+    "availability": true,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": false,
+    "supported": true,
+    "isPremium": false
+   },
+   {
+    "domain": "izwiredu.com",
+    "availability": true,
+    "pricingDetails": {
+     "registrationPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "renewalPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     },
+     "importPrice": {
+      "type": "PER_YEAR",
+      "price": {
+       "amount": 11.62,
+       "currency": "USD"
+      }
+     }
+    },
+    "registrarKey": "dynadot",
+    "durationValidationInYears": {
+     "min": 1,
+     "max": 10
+    },
+    "importable": false,
+    "supported": true,
+    "isPremium": false
+   }
+  ]
+ }
+]

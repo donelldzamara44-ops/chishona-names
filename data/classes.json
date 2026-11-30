@@ -1,0 +1,13 @@
+{
+  "_note": "How the 65 taken single words are sorted. First sorting: made by Claude Code on 28 November 2026 from the one thing its script read for each name (where the front page lands, and its title). 'reviewed' says whether Donell has checked that sorting by hand, and which names he changed. 'seen' holds what he saw when he opened a name himself. 'readings' holds a second way a joined phrase can be read.",
+  "reviewed": null,
+  "seen": {},
+  "readings": {},
+  "dead": ["mazita", "pfuma", "budiriro", "mwedzi"],
+  "resale": ["dzimba", "tariro", "mvura", "chikoro", "mazvita", "mombe", "mota"],
+  "broken": ["imba", "upfumi", "nyasha", "ropafadzo", "nzira", "hama", "musika", "nzou"],
+  "other": ["zita", "musha", "mari", "basa", "simba", "amai", "baba", "vana", "mutemo", "izwi", "zuva", "gomo", "munda", "tenda"],
+  "region": ["moyo", "shamwari", "rwizi", "sadza", "mbira"],
+  "placeholder": ["ruzivo", "sekuru", "nhaka"],
+  "untold": ["kumusha", "mabasa", "chitoro", "rudo", "runyararo", "chiedza", "mukana", "mhuri", "mukoma", "mbuya", "nyika", "nhau", "mashoko", "nyeredzi", "shumba", "huku", "hove", "bhuku", "ndege", "tatenda", "makorokoto", "chipo", "mukuru", "rufaro"]
+}

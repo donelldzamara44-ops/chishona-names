@@ -1,0 +1,14 @@
+[
+  ["zitarangu", "zita rangu", "my name"], ["zitaredu", "zita redu", "our name"], ["mazitaedu", "mazita edu", "our names"],
+  ["mushawangu", "musha wangu", "my home"], ["mushawedu", "musha wedu", "our home"], ["kumushakwedu", "kumusha kwedu", "our home place"],
+  ["imbayangu", "imba yangu", "my house"], ["imbayedu", "imba yedu", "our house"], ["vakaimba", "vaka imba", "build a house"], ["tengaimba", "tenga imba", "buy a house"], ["tengesaimba", "tengesa imba", "sell a house"],
+  ["mariyangu", "mari yangu", "my money"], ["mariyedu", "mari yedu", "our money"], ["tumiramari", "tumira mari", "send money"], ["chengetamari", "chengeta mari", "keep money, save money"],
+  ["basarangu", "basa rangu", "my job"], ["tsvagabasa", "tsvaga basa", "look for a job"], ["mabasaedu", "mabasa edu", "our jobs"],
+  ["mhuriyangu", "mhuri yangu", "my family"], ["mhuriyedu", "mhuri yedu", "our family"], ["vanavangu", "vana vangu", "my children"], ["shamwariyangu", "shamwari yangu", "my friend"],
+  ["nyikayedu", "nyika yedu", "our country"], ["nhakayedu", "nhaka yedu", "our inheritance"], ["mutemowedu", "mutemo wedu", "our law"],
+  ["chitorochangu", "chitoro changu", "my shop"], ["chitorochedu", "chitoro chedu", "our shop"], ["musikawedu", "musika wedu", "our market"], ["tengapano", "tenga pano", "buy here"], ["tengesapano", "tengesa pano", "sell here"],
+  ["motayangu", "mota yangu", "my car"], ["tengamota", "tenga mota", "buy a car"], ["mundawangu", "munda wangu", "my field"], ["mombedzangu", "mombe dzangu", "my cattle"],
+  ["chikorochedu", "chikoro chedu", "our school"], ["dzidzashona", "dzidza Shona", "learn Shona"], ["bhukurangu", "bhuku rangu", "my book"],
+  ["moyowangu", "moyo wangu", "my heart"], ["rudorwangu", "rudo rwangu", "my love"], ["tinotenda", "tinotenda", "we thank you"], ["ndatenda", "ndatenda", "I thank you"], ["mazvitaenyu", "mazvita enyu", "thank you all"],
+  ["taurashona", "taura Shona", "speak Shona"], ["nhaudzedu", "nhau dzedu", "our news"], ["izwirangu", "izwi rangu", "my voice"], ["izwiredu", "izwi redu", "our voice"]
+]

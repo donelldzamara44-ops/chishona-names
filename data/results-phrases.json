@@ -1,0 +1,1934 @@
+[
+ {
+  "phrase": "zita rangu",
+  "meaning": "my name",
+  "domain": "zitarangu.com",
+  "asked_at": "2026-11-28T15:52:10.647Z",
+  "answer": {
+   "domain": "zitarangu.com",
+   "availability": false,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": true,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "zita redu",
+  "meaning": "our name",
+  "domain": "zitaredu.com",
+  "asked_at": "2026-11-28T15:52:12.689Z",
+  "answer": {
+   "domain": "zitaredu.com",
+   "availability": true,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": false,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "mazita edu",
+  "meaning": "our names",
+  "domain": "mazitaedu.com",
+  "asked_at": "2026-11-28T15:52:14.727Z",
+  "answer": {
+   "domain": "mazitaedu.com",
+   "availability": true,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": false,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "musha wangu",
+  "meaning": "my home",
+  "domain": "mushawangu.com",
+  "asked_at": "2026-11-28T15:52:16.840Z",
+  "answer": {
+   "domain": "mushawangu.com",
+   "availability": false,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": true,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "musha wedu",
+  "meaning": "our home",
+  "domain": "mushawedu.com",
+  "asked_at": "2026-11-28T15:52:18.919Z",
+  "answer": {
+   "domain": "mushawedu.com",
+   "availability": false,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": true,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "kumusha kwedu",
+  "meaning": "our home place",
+  "domain": "kumushakwedu.com",
+  "asked_at": "2026-11-28T15:52:20.972Z",
+  "answer": {
+   "domain": "kumushakwedu.com",
+   "availability": true,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": false,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "imba yangu",
+  "meaning": "my house",
+  "domain": "imbayangu.com",
+  "asked_at": "2026-11-28T15:52:23.318Z",
+  "answer": {
+   "domain": "imbayangu.com",
+   "availability": true,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": false,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "imba yedu",
+  "meaning": "our house",
+  "domain": "imbayedu.com",
+  "asked_at": "2026-11-28T15:52:25.295Z",
+  "answer": {
+   "domain": "imbayedu.com",
+   "availability": false,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": true,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "vaka imba",
+  "meaning": "build a house",
+  "domain": "vakaimba.com",
+  "asked_at": "2026-11-28T15:52:27.302Z",
+  "answer": {
+   "domain": "vakaimba.com",
+   "availability": true,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": false,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "tenga imba",
+  "meaning": "buy a house",
+  "domain": "tengaimba.com",
+  "asked_at": "2026-11-28T15:52:29.378Z",
+  "answer": {
+   "domain": "tengaimba.com",
+   "availability": true,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": false,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "tengesa imba",
+  "meaning": "sell a house",
+  "domain": "tengesaimba.com",
+  "asked_at": "2026-11-28T15:52:31.334Z",
+  "answer": {
+   "domain": "tengesaimba.com",
+   "availability": true,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": false,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "mari yangu",
+  "meaning": "my money",
+  "domain": "mariyangu.com",
+  "asked_at": "2026-11-28T15:52:33.352Z",
+  "answer": {
+   "domain": "mariyangu.com",
+   "availability": false,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": true,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "mari yedu",
+  "meaning": "our money",
+  "domain": "mariyedu.com",
+  "asked_at": "2026-11-28T15:52:35.358Z",
+  "answer": {
+   "domain": "mariyedu.com",
+   "availability": true,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": false,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "tumira mari",
+  "meaning": "send money",
+  "domain": "tumiramari.com",
+  "asked_at": "2026-11-28T15:52:37.352Z",
+  "answer": {
+   "domain": "tumiramari.com",
+   "availability": true,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": false,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "chengeta mari",
+  "meaning": "keep money, save money",
+  "domain": "chengetamari.com",
+  "asked_at": "2026-11-28T15:52:39.367Z",
+  "answer": {
+   "domain": "chengetamari.com",
+   "availability": true,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": false,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "basa rangu",
+  "meaning": "my job",
+  "domain": "basarangu.com",
+  "asked_at": "2026-11-28T15:52:41.413Z",
+  "answer": {
+   "domain": "basarangu.com",
+   "availability": true,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": false,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "tsvaga basa",
+  "meaning": "look for a job",
+  "domain": "tsvagabasa.com",
+  "asked_at": "2026-11-28T15:52:43.815Z",
+  "answer": {
+   "domain": "tsvagabasa.com",
+   "availability": true,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": false,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "mabasa edu",
+  "meaning": "our jobs",
+  "domain": "mabasaedu.com",
+  "asked_at": "2026-11-28T15:52:46.215Z",
+  "answer": {
+   "domain": "mabasaedu.com",
+   "availability": true,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": false,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "mhuri yangu",
+  "meaning": "my family",
+  "domain": "mhuriyangu.com",
+  "asked_at": "2026-11-28T15:52:48.239Z",
+  "answer": {
+   "domain": "mhuriyangu.com",
+   "availability": false,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": true,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "mhuri yedu",
+  "meaning": "our family",
+  "domain": "mhuriyedu.com",
+  "asked_at": "2026-11-28T15:52:50.261Z",
+  "answer": {
+   "domain": "mhuriyedu.com",
+   "availability": true,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": false,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "vana vangu",
+  "meaning": "my children",
+  "domain": "vanavangu.com",
+  "asked_at": "2026-11-28T15:52:52.310Z",
+  "answer": {
+   "domain": "vanavangu.com",
+   "availability": true,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": false,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "shamwari yangu",
+  "meaning": "my friend",
+  "domain": "shamwariyangu.com",
+  "asked_at": "2026-11-28T15:52:54.362Z",
+  "answer": {
+   "domain": "shamwariyangu.com",
+   "availability": true,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": false,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "nyika yedu",
+  "meaning": "our country",
+  "domain": "nyikayedu.com",
+  "asked_at": "2026-11-28T15:52:56.441Z",
+  "answer": {
+   "domain": "nyikayedu.com",
+   "availability": true,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": false,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "nhaka yedu",
+  "meaning": "our inheritance",
+  "domain": "nhakayedu.com",
+  "asked_at": "2026-11-28T15:52:58.412Z",
+  "answer": {
+   "domain": "nhakayedu.com",
+   "availability": false,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": true,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "mutemo wedu",
+  "meaning": "our law",
+  "domain": "mutemowedu.com",
+  "asked_at": "2026-11-28T15:53:00.581Z",
+  "answer": {
+   "domain": "mutemowedu.com",
+   "availability": true,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": false,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "chitoro changu",
+  "meaning": "my shop",
+  "domain": "chitorochangu.com",
+  "asked_at": "2026-11-28T15:53:02.706Z",
+  "answer": {
+   "domain": "chitorochangu.com",
+   "availability": true,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": false,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "chitoro chedu",
+  "meaning": "our shop",
+  "domain": "chitorochedu.com",
+  "asked_at": "2026-11-28T15:53:04.673Z",
+  "answer": {
+   "domain": "chitorochedu.com",
+   "availability": true,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": false,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "musika wedu",
+  "meaning": "our market",
+  "domain": "musikawedu.com",
+  "asked_at": "2026-11-28T15:53:06.651Z",
+  "answer": {
+   "domain": "musikawedu.com",
+   "availability": false,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": true,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "tenga pano",
+  "meaning": "buy here",
+  "domain": "tengapano.com",
+  "asked_at": "2026-11-28T15:53:08.792Z",
+  "answer": {
+   "domain": "tengapano.com",
+   "availability": true,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": false,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "tengesa pano",
+  "meaning": "sell here",
+  "domain": "tengesapano.com",
+  "asked_at": "2026-11-28T15:53:10.794Z",
+  "answer": {
+   "domain": "tengesapano.com",
+   "availability": true,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": false,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "mota yangu",
+  "meaning": "my car",
+  "domain": "motayangu.com",
+  "asked_at": "2026-11-28T15:53:12.805Z",
+  "answer": {
+   "domain": "motayangu.com",
+   "availability": true,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": false,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "tenga mota",
+  "meaning": "buy a car",
+  "domain": "tengamota.com",
+  "asked_at": "2026-11-28T15:53:14.864Z",
+  "answer": {
+   "domain": "tengamota.com",
+   "availability": true,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": false,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "munda wangu",
+  "meaning": "my field",
+  "domain": "mundawangu.com",
+  "asked_at": "2026-11-28T15:53:16.924Z",
+  "answer": {
+   "domain": "mundawangu.com",
+   "availability": true,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": false,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "mombe dzangu",
+  "meaning": "my cattle",
+  "domain": "mombedzangu.com",
+  "asked_at": "2026-11-28T15:53:18.969Z",
+  "answer": {
+   "domain": "mombedzangu.com",
+   "availability": true,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": false,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "chikoro chedu",
+  "meaning": "our school",
+  "domain": "chikorochedu.com",
+  "asked_at": "2026-11-28T15:53:20.976Z",
+  "answer": {
+   "domain": "chikorochedu.com",
+   "availability": true,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": false,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "dzidza Shona",
+  "meaning": "learn Shona",
+  "domain": "dzidzashona.com",
+  "asked_at": "2026-11-28T15:53:22.900Z",
+  "answer": {
+   "domain": "dzidzashona.com",
+   "availability": false,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": true,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "bhuku rangu",
+  "meaning": "my book",
+  "domain": "bhukurangu.com",
+  "asked_at": "2026-11-28T15:53:24.912Z",
+  "answer": {
+   "domain": "bhukurangu.com",
+   "availability": true,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": false,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "moyo wangu",
+  "meaning": "my heart",
+  "domain": "moyowangu.com",
+  "asked_at": "2026-11-28T15:53:26.866Z",
+  "answer": {
+   "domain": "moyowangu.com",
+   "availability": false,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": true,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "rudo rwangu",
+  "meaning": "my love",
+  "domain": "rudorwangu.com",
+  "asked_at": "2026-11-28T15:53:28.873Z",
+  "answer": {
+   "domain": "rudorwangu.com",
+   "availability": true,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": false,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "tinotenda",
+  "meaning": "we thank you",
+  "domain": "tinotenda.com",
+  "asked_at": "2026-11-28T15:53:30.862Z",
+  "answer": {
+   "domain": "tinotenda.com",
+   "availability": false,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": true,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "ndatenda",
+  "meaning": "I thank you",
+  "domain": "ndatenda.com",
+  "asked_at": "2026-11-28T15:53:32.872Z",
+  "answer": {
+   "domain": "ndatenda.com",
+   "availability": true,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": false,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "mazvita enyu",
+  "meaning": "thank you all",
+  "domain": "mazvitaenyu.com",
+  "asked_at": "2026-11-28T15:53:34.924Z",
+  "answer": {
+   "domain": "mazvitaenyu.com",
+   "availability": true,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": false,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "taura Shona",
+  "meaning": "speak Shona",
+  "domain": "taurashona.com",
+  "asked_at": "2026-11-28T15:53:37.012Z",
+  "answer": {
+   "domain": "taurashona.com",
+   "availability": true,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": false,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "nhau dzedu",
+  "meaning": "our news",
+  "domain": "nhaudzedu.com",
+  "asked_at": "2026-11-28T15:53:38.998Z",
+  "answer": {
+   "domain": "nhaudzedu.com",
+   "availability": true,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": false,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "izwi rangu",
+  "meaning": "my voice",
+  "domain": "izwirangu.com",
+  "asked_at": "2026-11-28T15:53:41.046Z",
+  "answer": {
+   "domain": "izwirangu.com",
+   "availability": true,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": false,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ },
+ {
+  "phrase": "izwi redu",
+  "meaning": "our voice",
+  "domain": "izwiredu.com",
+  "asked_at": "2026-11-28T15:53:43.234Z",
+  "answer": {
+   "domain": "izwiredu.com",
+   "availability": true,
+   "pricingDetails": {
+    "registrationPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "renewalPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    },
+    "importPrice": {
+     "type": "PER_YEAR",
+     "price": {
+      "amount": 11.62,
+      "currency": "USD"
+     }
+    }
+   },
+   "registrarKey": "dynadot",
+   "durationValidationInYears": {
+    "min": 1,
+    "max": 10
+   },
+   "importable": false,
+   "supported": true,
+   "isPremium": false
+  },
+  "error": null
+ }
+]

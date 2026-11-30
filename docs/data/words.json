@@ -1,0 +1,12 @@
+[
+  ["zita", "name"], ["mazita", "names"], ["musha", "home"], ["kumusha", "at home, the family home"], ["imba", "house"], ["dzimba", "houses"],
+  ["mari", "money"], ["pfuma", "wealth"], ["upfumi", "riches"], ["basa", "work, a job"], ["mabasa", "jobs"], ["musika", "market"], ["chitoro", "shop"],
+  ["rudo", "love"], ["moyo", "heart"], ["tariro", "hope"], ["rufaro", "happiness"], ["runyararo", "peace"], ["nyasha", "grace"], ["ropafadzo", "blessing"],
+  ["simba", "strength, power"], ["ruzivo", "knowledge"], ["chiedza", "light"], ["nzira", "path, way"], ["mukana", "opportunity"], ["budiriro", "progress, success"],
+  ["mhuri", "family"], ["hama", "relative"], ["shamwari", "friend"], ["mukoma", "older brother"], ["amai", "mother"], ["baba", "father"], ["sekuru", "grandfather"], ["mbuya", "grandmother"], ["vana", "children"],
+  ["nyika", "country"], ["nhaka", "inheritance"], ["mutemo", "law"], ["nhau", "news"], ["mashoko", "words, news"], ["izwi", "voice, word"],
+  ["zuva", "sun, day"], ["mwedzi", "moon, month"], ["nyeredzi", "star"], ["gomo", "mountain"], ["rwizi", "river"], ["mvura", "water"], ["munda", "field"],
+  ["shumba", "lion"], ["nzou", "elephant"], ["mombe", "cattle"], ["huku", "chicken"], ["hove", "fish"], ["sadza", "the staple meal"], ["mbira", "the mbira, a musical instrument"],
+  ["chikoro", "school"], ["bhuku", "book"], ["mota", "car"], ["ndege", "aeroplane"],
+  ["tatenda", "we thank you"], ["mazvita", "thank you"], ["makorokoto", "congratulations"], ["chipo", "gift"], ["tenda", "believe, give thanks"], ["mukuru", "elder, the big one"]
+]
