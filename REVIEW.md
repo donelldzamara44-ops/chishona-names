@@ -24,7 +24,7 @@ what loaded. Three questions needed me and not a browser:
 
 | Name | First sorting | Now | Why |
 |---|---|---|---|
-| hama.com | broken | working, as something else | it opens in a browser: a company site. The certificate error was the script's. |
+| hama.com | broken | working, as something else | in a browser it forwards to countries.hama.com: Hama International, a company site. The first visit showed the page but timed out before it was recorded; a second, with a longer wait, recorded HTTP 200 and the title. The certificate error was the script's. |
 | nzira.com | broken | a placeholder | a contact page "for any business inquiries" |
 | imba.com | broken | could not tell | a security check page; the site behind it was not seen |
 | kumusha.com | could not tell | lands on a domain seller | it forwards to a for-sale page |

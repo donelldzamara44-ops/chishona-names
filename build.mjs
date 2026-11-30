@@ -106,7 +106,7 @@ const wrongFirst = rev?.by ? `
     <h2>What I got wrong first, and how it was caught</h2>
     <div class="prose">
       <p>The first sorting, kept in this page’s history, filed 8 names as broken and 24 as “could not tell”, from one script visit each. A review found that it trusted the script too much. So the ${rev.opened} doubtful names were opened again in a real browser on ${esc(rev.on)}, and I judged each from what loaded.</p>
-      <p><em>hama.com</em>: the script reported a certificate error and the name was filed as broken. In a browser it opens: a working company site. The error was the script’s.</p>
+      <p><em>hama.com</em>: the script reported a certificate error and the name was filed as broken. In a browser it forwards to countries.hama.com: Hama International, a working company site. The first browser visit showed the page but timed out before it was recorded, so it was opened once more with a longer wait (HTTP 200, with its title; both visits are in the record). The certificate error was the script’s.</p>
       <p><em>musika.com</em>: the first record said both “has an address” and “not found”. It forwards to another address that does not exist. Still dead, and now I know why.</p>
       <p><em>mukuru.com</em>: a bot check hid the page, so it was filed under “could not tell”. I know that name. It is Mukuru, the money-transfer company many families here use, and it holds the one-word name while <em>tumiramari.com</em> was free.</p>
       <p><em>kumusha.com</em>: filed under “could not tell”. It forwards to a seller’s for-sale page.</p>

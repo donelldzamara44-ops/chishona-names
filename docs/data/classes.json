@@ -8,7 +8,7 @@
     "changed": ["hama", "nzira", "imba", "kumusha", "mukuru", "mbira", "rufaro", "nhaka"]
   },
   "seen": {
-    "hama": "a working site for Hama, a company; it forwards to countries.hama.com. The script's certificate error was the script's, not the site's.",
+    "hama": "it forwards to countries.hama.com, the site of Hama International, a company. The first browser visit showed the page but timed out before it was recorded; a second, with a longer wait, recorded HTTP 200 and the title. The certificate error was the script's, not the site's.",
     "nzira": "a page titled NZIRA.COM with a contact form \"for any business inquiries\"",
     "nzou": "the connection was reset in the browser too",
     "musika": "it forwards to www.theamericandream.com, an address that does not exist",

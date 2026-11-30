@@ -110,5 +110,14 @@
   "ends_on": "http://tatenda.com/",
   "title": "",
   "error": null
+ },
+ {
+  "name": "hama.com",
+  "opened_at": "2026-11-30T12:23:13.344Z",
+  "status": 200,
+  "ends_on": "https://countries.hama.com/",
+  "title": "Hama International – Country Overview & Global Locations | hama.com",
+  "error": null,
+  "note": "second visit, with a 90 second wait"
  }
 ]
