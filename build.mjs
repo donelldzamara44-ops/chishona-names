@@ -29,8 +29,8 @@ const bulkSeconds = Math.round(bulk.reduce((a, c) => a + c.ms, 0) / 1000);
 const KINDS = [
   ['dead', 'Gave no address', 'the lookup returned no IPv4 address; the name may still carry email'],
   ['resale', 'Lands on a domain seller', 'the front page redirects to a seller of names'],
-  ['broken', 'The visit failed or the site had expired', 'what I saw when I opened it myself'],
-  ['other', 'Working, unrelated to the ChiShona word', 'a surname, an acronym, a word in another language, or a redirect elsewhere'],
+  ['broken', 'Failed or expired', 'it failed in a real browser too, or showed an expired or unconnected site'],
+  ['other', 'Working, as something else', 'a brand, a surname, an acronym, a word in another language, or a redirect elsewhere'],
   ['region', 'Working, and from the region', 'its title, or what I know of the name, ties it to southern Africa'],
   ['placeholder', 'A placeholder', '"coming soon", or a host\'s or registrar\'s default page'],
   ['untold', 'Answered, I could not tell', 'no title, a title that is only the name, or a bot check'],
@@ -90,8 +90,30 @@ const singleRows = KINDS.flatMap(([k, label]) => classes[k].map((w) => {
 // Who sorted the single words. Until the candidate has checked them himself the page says so and is not ready.
 const rev = classes.reviewed;
 const sortedBy = rev?.by
-  ? `Claude Code sorted the ${singles.length} single words first, from one title each. I then opened the doubtful ones myself and changed ${rev.changed.length} of them; the table shows what the script read and, where I looked by hand, what I saw.`
+  ? `Claude Code sorted the ${singles.length} single words first, from one script visit each. I then had the ${rev.opened} doubtful ones opened in a real browser, judged each from what loaded, and ${rev.changed.length} names changed class. The table shows what the script read and, where a name was opened again, what was seen.`
   : `Claude Code sorted the ${singles.length} single words, from one title each. I have not yet checked that sorting by hand.`;
+// "What I got wrong first": each example is checked against the files before the page may say it.
+const was = (w, k) => must(classes[k].includes(w), `${w} is not sorted as ${k}`);
+if (rev?.by) {
+  was('hama', 'other'); was('musika', 'broken'); was('kumusha', 'resale'); was('mukuru', 'region');
+  must(live.get('hama.com').error?.includes('UNABLE_TO_VERIFY_LEAF_SIGNATURE'), 'the first hama error is not the certificate one');
+  must(live.get('musika.com').resolves === true && live.get('musika.com').error?.includes('ENOTFOUND'), 'the first musika record is not the contradiction');
+  must(!FIRST_KEYS().includes('vakaimba') && classes.readings?.['vakaimba.com'], 'vakaimba is still in the ten, or its second reading is not recorded');
+}
+function FIRST_KEYS() { return read('first-ten.json').map(([j]) => j); }
+const wrongFirst = rev?.by ? `
+  <section>
+    <h2>What I got wrong first, and how it was caught</h2>
+    <div class="prose">
+      <p>The first sorting, kept in this page’s history, filed 8 names as broken and 24 as “could not tell”, from one script visit each. A review found that it trusted the script too much. So the ${rev.opened} doubtful names were opened again in a real browser on ${esc(rev.on)}, and I judged each from what loaded.</p>
+      <p><em>hama.com</em>: the script reported a certificate error and the name was filed as broken. In a browser it opens: a working company site. The error was the script’s.</p>
+      <p><em>musika.com</em>: the first record said both “has an address” and “not found”. It forwards to another address that does not exist. Still dead, and now I know why.</p>
+      <p><em>mukuru.com</em>: a bot check hid the page, so it was filed under “could not tell”. I know that name. It is Mukuru, the money-transfer company many families here use, and it holds the one-word name while <em>tumiramari.com</em> was free.</p>
+      <p><em>kumusha.com</em>: filed under “could not tell”. It forwards to a seller’s for-sale page.</p>
+      <p><em>vakaimba</em>: I had it in my ten as <em>vaka imba</em>, “build a house”. Joined up it also reads as “they sang”. It is out of the ten.</p>
+      <p>What I do differently now: one automated visit is not evidence. The doubtful ones get opened in a real browser before anything is counted.</p>
+    </div>
+  </section>` : '';
 if (!rev?.by) console.warn('NOT READY TO PUBLISH: the sorting of the single words has not been checked by hand (data/classes.json "reviewed").');
 
 const css = readFileSync(join(dir, 'page.css'), 'utf8');
@@ -115,6 +137,8 @@ const body = (extra) => `
     <ol class="first">
 ${firstRows}
     </ol>
+    <div class="files"><a class="btn" href="https://namefi.io/cart/add-from-url?add_to_cart=${FIRST.map(([j]) => `${j}.com`).join(',')}">Put all ten in a Namefi cart</a></div>
+    <p class="sub">That button is your own add-to-cart link from the API reference. It only fills a cart; nothing is bought by opening it.</p>
     <details>
       <summary>All ${phrases.length} phrases, free and taken</summary>
       <div class="scroll"><table>
@@ -148,6 +172,8 @@ ${singleRows}
     </details>
   </section>
 
+${wrongFirst}
+
   <section>
     <h2>What I noticed in your answers</h2>
     <div class="prose">
@@ -167,7 +193,7 @@ ${singleRows}
   <section>
     <h2>How I made this</h2>
     <div class="prose">
-      <p>I build by directing AI agents. The meanings and the joined phrases are mine: I am a native speaker and I checked each one. Claude Code wrote the scripts and ran them. It called <code>GET /v-next/search/availability</code> once for each name with a pause between calls and kept every answer exactly as it came, on 28 November 2026 between ${t0} and ${t1} UTC. No account, no key: your open search made this possible.</p>
+      <p>I build by directing AI agents. The meanings and the joined phrases are mine to answer for: I am a native speaker and I checked each one. Claude Code wrote the scripts and ran them. It called <code>GET /v-next/search/availability</code> once for each name with a pause between calls and kept every answer exactly as it came, on 28 November 2026 between ${t0} and ${t1} UTC. No account, no key: your open search made this possible.</p>
       <p>After that run I found <code>/v-next/search/bulk-availability</code> in your reference: I had asked one name at a time when I could have sent lists. So I ran all ${all.length} again through it, in ${bulk.length} calls that took about ${bulkSeconds} seconds together. Every answer matched the first run.</p>
       <p>“Free” and “taken” are your search’s words at that minute, not mine.</p>
     </div>
@@ -180,8 +206,8 @@ ${singleRows}
   </footer>
 </div>`;
 
-const FILES = ['results.json', 'results-phrases.json', 'results-bulk.json', 'results-live.json', 'classes.json', 'first-ten.json', 'words.json', 'phrases.json', 'run.mjs', 'run2.mjs', 'run3.mjs'];
-const dataLinks = `<div class="files"><a class="btn quiet" href="data/results.json">Raw answers: single words</a><a class="btn quiet" href="data/results-phrases.json">Raw answers: phrases</a><a class="btn quiet" href="data/results-bulk.json">The bulk run</a><a class="btn quiet" href="data/results-live.json">What each front page said</a><a class="btn quiet" href="data/classes.json">How the words were sorted</a><a class="btn quiet" href="data/run.mjs">Script 1</a><a class="btn quiet" href="data/run2.mjs">Script 2</a><a class="btn quiet" href="data/run3.mjs">Script 3</a></div>`;
+const FILES = ['results.json', 'results-phrases.json', 'results-bulk.json', 'results-live.json', 'browser-visits.json', 'classes.json', 'first-ten.json', 'words.json', 'phrases.json', 'run.mjs', 'run2.mjs', 'run3.mjs', 'run4-browser.cjs'];
+const dataLinks = `<div class="files"><a class="btn quiet" href="data/results.json">Raw answers: single words</a><a class="btn quiet" href="data/results-phrases.json">Raw answers: phrases</a><a class="btn quiet" href="data/results-bulk.json">The bulk run</a><a class="btn quiet" href="data/results-live.json">The script’s visits</a><a class="btn quiet" href="data/browser-visits.json">The real-browser visits</a><a class="btn quiet" href="data/classes.json">How the words are sorted</a>${site.repo ? `<a class="btn quiet" href="${esc(site.repo)}/commits/main">The history of this page</a>` : ''}</div>`;
 const title = 'ChiShona names, checked with Namefi';
 const page = `<!doctype html>
 <html lang="en">

@@ -1,13 +1,36 @@
 {
-  "_note": "How the 65 taken single words are sorted. First sorting: made by Claude Code on 28 November 2026 from the one thing its script read for each name (where the front page lands, and its title). 'reviewed' says whether Donell has checked that sorting by hand, and which names he changed. 'seen' holds what he saw when he opened a name himself. 'readings' holds a second way a joined phrase can be read.",
-  "reviewed": null,
-  "seen": {},
-  "readings": {},
+  "_note": "How the 65 taken single words are sorted. First sorting: made by Claude Code on 28 November 2026 from the one thing its script read for each name (where the front page lands, and its title). 'reviewed' says who checked that sorting, how, and which names changed class. 'seen' holds what loaded when a name was opened again in a real browser on 30 November 2026 (data/browser-visits.json). 'readings' holds a second way a joined phrase can be read.",
+  "reviewed": {
+    "by": "Donell",
+    "on": "30 November 2026",
+    "opened": 14,
+    "how": "A review of the first version found it trusted one script visit too much. I had Claude Code open the 14 doubtful names in a real browser and show me each page. I judged them from what loaded. Mukuru I know myself; rufaro.com I do not read as a place from our region.",
+    "changed": ["hama", "nzira", "imba", "kumusha", "mukuru", "mbira", "rufaro", "nhaka"]
+  },
+  "seen": {
+    "hama": "a working site for Hama, a company; it forwards to countries.hama.com. The script's certificate error was the script's, not the site's.",
+    "nzira": "a page titled NZIRA.COM with a contact form \"for any business inquiries\"",
+    "nzou": "the connection was reset in the browser too",
+    "musika": "it forwards to www.theamericandream.com, an address that does not exist",
+    "imba": "a security check page for www.imba.com; the site behind it was not seen",
+    "upfumi": "\"This store is unavailable\"",
+    "nyasha": "\"Website Expired\"",
+    "ropafadzo": "\"This domain isn't connected to a site\"",
+    "mukuru": "a security check page. I know the name: Mukuru, the money-transfer company.",
+    "sadza": "a working site for Zimbabweans abroad: medical and funeral cover, a diaspora network",
+    "mbira": "a working site for a company called Mbira Technologies",
+    "rufaro": "a working site showing a lodge and \"featured destinations\". I do not read it as a place from our region.",
+    "kumusha": "it forwards to a seller's for-sale page for the name",
+    "tatenda": "a blank page"
+  },
+  "readings": {
+    "vakaimba.com": "joined up, it also reads as \"they sang\""
+  },
   "dead": ["mazita", "pfuma", "budiriro", "mwedzi"],
-  "resale": ["dzimba", "tariro", "mvura", "chikoro", "mazvita", "mombe", "mota"],
-  "broken": ["imba", "upfumi", "nyasha", "ropafadzo", "nzira", "hama", "musika", "nzou"],
-  "other": ["zita", "musha", "mari", "basa", "simba", "amai", "baba", "vana", "mutemo", "izwi", "zuva", "gomo", "munda", "tenda"],
-  "region": ["moyo", "shamwari", "rwizi", "sadza", "mbira"],
-  "placeholder": ["ruzivo", "sekuru", "nhaka"],
-  "untold": ["kumusha", "mabasa", "chitoro", "rudo", "runyararo", "chiedza", "mukana", "mhuri", "mukoma", "mbuya", "nyika", "nhau", "mashoko", "nyeredzi", "shumba", "huku", "hove", "bhuku", "ndege", "tatenda", "makorokoto", "chipo", "mukuru", "rufaro"]
+  "resale": ["dzimba", "tariro", "mvura", "chikoro", "mazvita", "mombe", "mota", "kumusha"],
+  "broken": ["nzou", "musika", "upfumi", "nyasha", "ropafadzo"],
+  "other": ["zita", "musha", "mari", "basa", "simba", "amai", "baba", "vana", "mutemo", "izwi", "zuva", "gomo", "munda", "tenda", "hama", "mbira", "rufaro"],
+  "region": ["moyo", "shamwari", "rwizi", "sadza", "mukuru"],
+  "placeholder": ["ruzivo", "sekuru", "nhaka", "nzira"],
+  "untold": ["mabasa", "chitoro", "rudo", "runyararo", "chiedza", "mukana", "mhuri", "mukoma", "mbuya", "nyika", "nhau", "mashoko", "nyeredzi", "shumba", "huku", "hove", "bhuku", "ndege", "tatenda", "makorokoto", "chipo", "imba"]
 }

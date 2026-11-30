@@ -1,0 +1,114 @@
+[
+ {
+  "name": "hama.com",
+  "opened_at": "2026-11-30T11:41:01.047Z",
+  "status": null,
+  "ends_on": "https://countries.hama.com/",
+  "title": null,
+  "error": "page.goto: Timeout 30000ms exceeded."
+ },
+ {
+  "name": "nzira.com",
+  "opened_at": "2026-11-30T11:41:37.569Z",
+  "status": 200,
+  "ends_on": "https://www.nzira.com/",
+  "title": "NZIRA.COM",
+  "error": null
+ },
+ {
+  "name": "nzou.com",
+  "opened_at": "2026-11-30T11:41:49.657Z",
+  "status": null,
+  "ends_on": "about:blank",
+  "title": null,
+  "error": "page.goto: net::ERR_CONNECTION_RESET at http://nzou.com/"
+ },
+ {
+  "name": "musika.com",
+  "opened_at": "2026-11-30T11:41:51.142Z",
+  "status": null,
+  "ends_on": "about:blank",
+  "title": null,
+  "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at http://musika.com/"
+ },
+ {
+  "name": "imba.com",
+  "opened_at": "2026-11-30T11:41:53.407Z",
+  "status": 403,
+  "ends_on": "https://www.imba.com/",
+  "title": "Just a moment...",
+  "error": null
+ },
+ {
+  "name": "upfumi.com",
+  "opened_at": "2026-11-30T11:42:00.750Z",
+  "status": 423,
+  "ends_on": "https://upfumi.com/",
+  "title": "This store is unavailable",
+  "error": null
+ },
+ {
+  "name": "nyasha.com",
+  "opened_at": "2026-11-30T11:42:06.573Z",
+  "status": 404,
+  "ends_on": "https://www.nyasha.com/",
+  "title": "Squarespace - Website Expired",
+  "error": null
+ },
+ {
+  "name": "ropafadzo.com",
+  "opened_at": "2026-11-30T11:42:26.382Z",
+  "status": 404,
+  "ends_on": "https://ropafadzo.com/",
+  "title": "Reconnect Your Domain | Wix.com",
+  "error": null
+ },
+ {
+  "name": "mukuru.com",
+  "opened_at": "2026-11-30T11:42:33.388Z",
+  "status": 403,
+  "ends_on": "https://www.mukuru.com/",
+  "title": "Just a moment...",
+  "error": null
+ },
+ {
+  "name": "sadza.com",
+  "opened_at": "2026-11-30T11:42:43.017Z",
+  "status": 200,
+  "ends_on": "https://www.sadza.com/",
+  "title": "Sadza.com",
+  "error": null
+ },
+ {
+  "name": "mbira.com",
+  "opened_at": "2026-11-30T11:42:54.300Z",
+  "status": 200,
+  "ends_on": "https://www.mbira.com/",
+  "title": "Mbira Technologies",
+  "error": null
+ },
+ {
+  "name": "rufaro.com",
+  "opened_at": "2026-11-30T11:43:04.534Z",
+  "status": 200,
+  "ends_on": "https://www.rufaro.com/",
+  "title": "Home - Rufaro",
+  "error": null
+ },
+ {
+  "name": "kumusha.com",
+  "opened_at": "2026-11-30T11:43:17.264Z",
+  "status": 200,
+  "ends_on": "https://forsale.godaddy.com/forsale/kumusha.com?utm_source=TDFS_BINNS&utm_medium=parkedpages&utm_campaign=x_corp_tdfs-binns_base&traffic_type=TDFS_BINNS&traffic_id=binns&",
+  "title": "Access Denied",
+  "error": null
+ },
+ {
+  "name": "tatenda.com",
+  "opened_at": "2026-11-30T11:43:24.000Z",
+  "status": 200,
+  "ends_on": "http://tatenda.com/",
+  "title": "",
+  "error": null
+ }
+]
